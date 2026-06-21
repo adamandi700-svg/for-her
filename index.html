@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Good Night ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Georgia',serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to bottom,#0f172a,#1e1b4b,#312e81);
+overflow:hidden;
+color:white;
+}
+
+/* Stars */
+.star{
+position:absolute;
+color:white;
+animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+0%,100%{opacity:.2;}
+50%{opacity:1;}
+}
+
+/* Card */
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:30px;
+width:85%;
+max-width:550px;
+text-align:center;
+box-shadow:0 0 30px rgba(255,255,255,.2);
+}
+
+h1{
+font-size:2.3em;
+margin-bottom:20px;
+}
+
+button{
+background:#ff5c8a;
+color:white;
+border:none;
+padding:15px 30px;
+border-radius:50px;
+font-size:1.1em;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+#message{
+display:none;
+margin-top:25px;
+line-height:1.9;
+font-size:1.1em;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.hearts{
+font-size:1.4em;
+margin-top:20px;
+color:#ff8fb1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="star" style="top:8%;left:15%">✦</div>
+<div class="star" style="top:20%;left:80%">✦</div>
+<div class="star" style="top:70%;left:12%">✦</div>
+<div class="star" style="top:60%;left:88%">✦</div>
+<div class="star" style="top:35%;left:5%">✦</div>
+
+<div class="card">
+
+<h1>🌙 For Kholoudty ❤️</h1>
+
+<button onclick="showMessage()">
+Open Message ❤️
+</button>
+
+<div id="message">
+
+<h2>Good Night ❤️</h2>
+
+<p>
+Sleep well, my love.<br><br>
+
+No matter how long the day was, you still manage to be my favorite thought.<br><br>
+
+May your dreams be as beautiful as your smile and may tomorrow bring you even more happiness.<br><br>
+
+Just wanted you to know that you mean the world to me. ❤️
+</p>
+
+<div class="hearts">
+❤️ ✨ 🌙 ✨ ❤️
+</div>
+
+<p style="margin-top:20px;">
+Sweet dreams, beautiful.
+</p>
+
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
